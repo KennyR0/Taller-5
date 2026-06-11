@@ -1,0 +1,171 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background:#f1f5f9;
+    padding:40px 20px;
+    color:#334155;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    background:#ffffff;
+    padding:40px;
+    border-radius:16px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+h1{
+    text-align:center;
+    color:#1e293b;
+    margin-bottom:35px;
+    font-size:2.2rem;
+}
+
+h2{
+    text-align:center;
+    color:#1e293b;
+    margin:40px 0 25px;
+}
+
+form{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+}
+
+.grupo{
+    display:flex;
+    flex-direction:column;
+}
+
+label{
+    font-weight:600;
+    margin-bottom:8px;
+    color:#334155;
+}
+
+input,
+select{
+    width:100%;
+    padding:14px 16px;
+    border:1px solid #cbd5e1;
+    border-radius:10px;
+    font-size:15px;
+    transition:all .3s ease;
+    background:#fff;
+}
+
+input:focus,
+select:focus{
+    outline:none;
+    border-color:#2563eb;
+    box-shadow:0 0 0 4px rgba(37,99,235,0.15);
+}
+
+small{
+    margin-top:5px;
+    color:#dc2626;
+    font-size:13px;
+}
+
+button{
+    grid-column:span 2;
+    margin-top:10px;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:linear-gradient(135deg,#2563eb,#2563eb);
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(37,99,235,.3);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:25px;
+    overflow:hidden;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+thead{
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+    color:white;
+}
+
+th{
+    padding:16px;
+    font-weight:600;
+}
+
+td{
+    padding:14px;
+    text-align:center;
+    border-bottom:1px solid #e2e8f0;
+}
+
+tbody tr:nth-child(even){
+    background:#f8fafc;
+}
+
+tbody tr:hover{
+    background:#eaf2ff;
+}
+
+.btnEliminar{
+    background:#ef4444;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btnEliminar:hover{
+    background:#dc2626;
+}
+
+.error{
+    border:2px solid #ef4444 !important;
+}
+
+.correcto{
+    border:2px solid #22c55e !important;
+}
+
+@media(max-width:768px){
+
+    .container{
+        padding:25px;
+    }
+
+    form{
+        grid-template-columns:1fr;
+        gap:18px;
+    }
+
+    button{
+        grid-column:span 1;
+    }
+
+    table{
+        display:block;
+        overflow-x:auto;
+    }
+}
